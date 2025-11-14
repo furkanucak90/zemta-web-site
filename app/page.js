@@ -13,6 +13,9 @@ import { auth, db } from '../utils/firebase'; // Düzeltilmiş yol: app klasör�
 import { onAuthStateChanged, signInWithEmailAndPassword, signOut } from 'firebase/auth';
 import { collection, addDoc, onSnapshot, deleteDoc, doc } from 'firebase/firestore';
 
+// Content constants - Turkish text content
+import { SERVICES, PROJECTS, BLOG_POSTS, TESTIMONIALS, FAQ_ITEMS, TIMELINE_EVENTS } from '../utils/constants';
+
 // Lucide-react ikonları dinamik olarak içeri aktarılıyor
 const Phone = dynamic(() => import("lucide-react").then(mod => mod.Phone), { ssr: false });
 const Mail = dynamic(() => import("lucide-react").then(mod => mod.Mail), { ssr: false });
